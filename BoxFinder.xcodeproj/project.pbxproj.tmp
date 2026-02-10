@@ -1,0 +1,2 @@
+INFOPLIST_KEY_NSCameraUsageDescription = "BoxFinder needs camera access to take photos of boxes and items";
+INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "BoxFinder needs access to your photo library to select and organize photos";

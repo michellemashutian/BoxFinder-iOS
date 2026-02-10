@@ -1,4 +1,4 @@
-# BoxFinder MVP Spec (iOS 17.6+)
+# BoxFinder MVP Spec (iOS 16+)
 
 Goal:
 - Track storage containers ("boxes") with:
