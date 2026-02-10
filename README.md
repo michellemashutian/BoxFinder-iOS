@@ -41,3 +41,6 @@ https://dev.to/challenges/github-2026-01-21
 - Xcode
 - GitHub Copilot CLI
 - iOS 16+
+
+> Note: This is not the final version of the app. The UI and feature set were further refined in a later iteration using ChatGPT to improve usability and visual polish.
+
